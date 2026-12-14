@@ -6,7 +6,7 @@
     "dev": "next dev -p 3100",
     "build": "next build",
     "start": "next start -p 3100",
-    "test": "tsx src/lib/rules.test.ts"
+    "test": "KEPT_DATA=/tmp/kept-test.json tsx src/lib/flow.test.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "latest",
